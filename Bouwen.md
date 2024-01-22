@@ -1,1 +1,14 @@
-...
+#### `SVELTE INSTALLEREN`
+
+#### `STRAPI KOPPELEN`
+
+***
+
+
+#### `HEADER COMPONENT`
+
+#### `WLW LESSEN COMPONENT`
+
+#### `CSS COMPONENT`
+
+#### `FOOTER COMPONENT`
