@@ -139,7 +139,8 @@ Dit is geinspireed door Sannes CSS Challanges die ik heb meegenomen en verder  o
 </section>
 ```
 
-Text animatie
+**Text animatie**
+Met keyframes werken kan moeilijk zijn maar door het [transform translate](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate) te begrijpen help het met het maken van bewegende dingen.
 
 ```css
 
@@ -192,7 +193,9 @@ Text animatie
 	}
 ```
 
-Hartjes
+**Hartjes**
+Hier heb ik allemaal leuke animation technieken geleerd.
+
 ```css
 /* Emoji */
 
