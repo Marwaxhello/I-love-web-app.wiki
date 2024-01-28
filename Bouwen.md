@@ -231,3 +231,10 @@ Hier heb ik allemaal leuke animation technieken geleerd.
 		background-color: #ee5e5e;
 	}
 ```
+
+**Bronnen**
+
+* https://developer.mozilla.org/en-US/docs/Web/CSS/animation
+* https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate
+* https://codepen.io/shooft/pen/KKJEaLR?editors=0100
+* https://css-tricks.com/
