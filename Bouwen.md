@@ -232,7 +232,7 @@ Hier heb ik allemaal leuke animation technieken geleerd.
 	}
 ```
 
-**Bronnen**
+#### **Bronnen**
 
 * https://developer.mozilla.org/en-US/docs/Web/CSS/animation
 * https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translate
