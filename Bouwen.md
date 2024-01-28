@@ -1,6 +1,16 @@
 #### `SVELTE INSTALLEREN`
 
+**Installeren:**
+
+1. `npm create svelte@latest`
+
+2. `npm install`
+
+3. `npm run dev -- --open`
+
 #### `STRAPI KOPPELEN`
+
+Het koppelen van Strapi ga ik deze sprint niet halen en neem ik dit mee naar de volgende project
 
 ***
 
@@ -31,9 +41,67 @@ Search bar
    </article>
 </section>
 ```
+Navigatie
 
+```html
+<nav>
+    <ul>
+       <li><a href="#category1">Coding</a></li>
+       <li><a href="#category2">Web lessons</a></li>
+       <li><a href="#category3">CSS Challange</a></li>
+       <li><a href="#category4">Abroad</a></li>
+    </ul>
+</nav>
+```
 #### `WLW LESSEN COMPONENT`
+Carousel scroll
+
+```html
+	<section class="scroll-container">
+		<article class="image-container">
+			<img src="hand.jpeg" alt="Accessibility" loading="lazy" />
+			<aside class="overlay">
+				<p>Accessibility</p>
+			</aside>
+		</article>
+		<article class="image-container">
+			<img src="laying.jpeg" alt="Freelance" loading="lazy" />
+			<aside class="overlay">
+				<p>Freelance</p>
+			</aside>
+		</article>
+		<article class="image-container">
+			<img src="creative.jpeg" alt="Nl Design System" loading="lazy" />
+			<aside class="overlay">
+				<p>Nl Design System</p>
+			</aside>
+		</article>
+		<article class="image-container">
+			<img src="zzp.jpeg" alt="Scrum Crash Course" loading="lazy" />
+			<aside class="overlay">
+				<p>Scrum Crash Course</p>
+			</aside>
+		</article>
+	</section>
+```
 
 #### `CSS COMPONENT`
+Carousel scroll
+
+```html	<section class="scroll-container">
+		<article class="image-container">
+			<img src="Team Illustration.jpeg" alt="States of buttons, links etc" loading="lazy" />
+			<aside class="overlay">
+				<p>States</p>
+			</aside>
+		</article>
+		<article class="image-container">
+			<img src="Team Illustration.jpeg" alt="Emoji animation" loading="lazy" />
+			<aside class="overlay">
+				<p>Emoji Animation</p>
+			</aside>
+		</article>
+	</section>
+```
 
 #### `FOOTER COMPONENT`
